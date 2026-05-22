@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Credit Card sticking out of the wallet pocket at the top -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M38,32h32v18h-32z" />
+    
+    <!-- Dark magnetic strip on the credit card -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M38,36h32v4h-32z" />
+
+    <!-- Wallet Front Body with nice premium curve mappings -->
+    <path
+        android:fillColor="#E0F2FE"
+        android:pathData="M26,44h56v34c0,3.3 -2.7,6 -6,6h-44c-3.3,0 -6,-2.7 -6,-6z" />
+        
+    <!-- Inner pocket depth shadow line -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M26,48h56v6h-56z" />
+
+    <!-- Secure golden clasp strap with locking bolt -->
+    <path
+        android:fillColor="#FFCA28"
+        android:pathData="M64,54h14v16h-14z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M71,62a2,2 0 1,0 0,-4a2,2 0 1,0 0,4z" />
+
+    <!-- Highly secure glowing emblem check-shield sitting at upper-center -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M54,20c0,0 12,-4 12,-4v10c0,8 -12,12 -12,12c0,0 -12,-4 -12,-12v-10c0,0 12,4 12,4z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52.3,26.8l-2.1,-2.1l-0.8,0.8l2.9,2.9l5.1,-5.1l-0.8,-0.8z" />
+</vector>

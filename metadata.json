@@ -1,0 +1,6 @@
+{
+  "name": "PalPay",
+  "description": "A premium, safe, and fully-featured digital wallet and payment application like PayPal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
